@@ -100,8 +100,19 @@ details.tipos{
 .tipos summary {
     font-size: 35px;
     padding: 5px;
+    color: #092258;
 }
 
 .tipos p {
-    font-size: 20px;
+    margin: 2%;
+    color: #092258;
+    text-align: justify;
+    font-size: 24px;
+}
+
+.BeD {
+        margin: 2%;
+    color: #092258;
+    text-align: justify;
+    font-size: 25px;
 }
