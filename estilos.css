@@ -111,8 +111,19 @@ details.tipos{
 }
 
 .BeD {
-        margin: 2%;
+    margin: 2%;
     color: #092258;
     text-align: justify;
     font-size: 25px;
+}
+
+.BeD h2 {
+    margin: 2%;
+    padding: 1%;
+    font-size: 27px;
+    text-shadow: 1px 1px 2px #092258;
+    font-family: "Cinzel", serif;
+    background-color: #7194e06b;
+    display: inline-block;
+    border-radius: 20px;
 }
