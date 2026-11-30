@@ -91,6 +91,7 @@ p.textos {
     text-align: justify;
     font-size: 20px;
     font-family: "Manrope", sans-serif;
+    text-indent: 1.25cm;
 }
 /* Linha do tempo */
 section.linha-do-tempo {
@@ -225,6 +226,20 @@ div.topico-centro p {
     font-family: "Manrope", sans-serif;
 }
 
+/*Modelos de implementação*/
+div.modelos {
+    background-color: #8bafff;
+    padding: 1%;
+    border-radius: 15px;
+    text-align: justify;
+    margin: 2%;
+    font-family: "Manrope", sans-serif;
+    text-indent: 1.25cm;
+    border: 3px dashed #092258;
+    box-shadow: 0px 0px 5px #092258;
+    font-size: 18px;
+}
+
 /*Virtualizaçao*/
 
 h1#titulo_1 {
@@ -254,6 +269,7 @@ details.tipos{
     text-align: justify;
     font-size: 24px;
     font-family: "Manrope", sans-serif;
+    text-indent: 1.25cm;
 }
 .BeD {
     margin: 2%;
