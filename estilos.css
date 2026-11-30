@@ -4,10 +4,11 @@
 header#cabecalho h1 {
     font-size: 25px;
     color: antiquewhite;
+    white-space: nowrap;
 }
 header#cabecalho h2 {
     font-size: 20px;
-    width: 100%;
+    width: auto;
     color: antiquewhite;
 }
 body#corpo {
@@ -34,6 +35,13 @@ div.titulo-menu {
     box-shadow: 2px 2px 2px ;
     border-radius: 10px;
 }
+div.titulo {
+    flex: 1;
+    min-width: 0;
+}
+div.menu {
+    flex-shrink: 0;
+}
 nav.menu ol {
 	list-style: none;
     display: flex;
@@ -46,6 +54,8 @@ nav.menu li {
     padding: 7px;
     border-radius: 10px;
     transition: 1s;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 nav.menu li:hover {
     transform: scale(1.2);
