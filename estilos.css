@@ -89,6 +89,68 @@ p.textos {
     text-align: justify;
     font-size: 20px;
 }
+/* linha do tempo */
+section.linha-do-tempo {
+    position: relative;
+    width: 80%;
+    margin: 50px auto;
+}
+section.linha-do-tempo::before {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 100%;
+    background-color: #092258;
+    left: 50%;
+    transform: translateX(-50%);
+}
+div.evento {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+div.evento::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background-color: #092258;
+    border: 4px solid #8bafff;
+    border-radius: 50%;
+    top: 30px;
+    right: -10px;
+    z-index: 1;
+}
+div.conteudo {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #8bafff;
+    padding: 20px;
+    border-radius: 12px;
+}
+div.evento:nth-child(odd) {
+    left: 0;
+}
+div.evento:nth-child(even) {
+    margin-left: 50%;
+}
+div.evento:nth-child(odd)::before {
+    right: -12px;
+}
+div.evento:nth-child(even)::before {
+    left: -12px;
+}
+div.conteudo h2 {
+    color: #092258;
+    margin-bottom: 10px;
+}
+div.conteudo h3 {
+    margin-bottom: 8px;
+}
+div.conteudo p {
+    line-height: 1.6;
+}
 
 /*Virtualizaçao*/
 
