@@ -155,51 +155,56 @@ div.conteudo p {
 section.vantagens-desvantagens {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    gap: 50px;
     width: 85%;
     margin: 50px auto;
     box-sizing: border-box;
     text-align: center;
+    background-color: #8bb0ffc7;
+    padding: 20px;
+    border-radius: 10px;
 }
-div.coluna {
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-    background-color: rgb(245, 207, 201);
-    padding: 30px;
-    border-radius: 15px;
+div.vantagens , div.desvantagens {
+    display: flex;
+    flex-direction: column;   
+}
+div.vantagens div.topico:last-child ,
+div.desvantagens div.topico:last-child {
+    flex: 1;
 }
 div.coluna h2 {
     text-align: center;
-    color: rgb(173, 96, 96);
+    color: #092258;
     margin-bottom: 25px;
 }
 div.topico {
     margin-bottom: 25px;
     padding-bottom: 15px;
-    border-bottom: 1px solid rgb(173, 96, 96);
-}
-div.topico-centro {
-    margin-bottom: 25px;
-    padding-bottom: 15px;
-    border-bottom: 1px solid rgb(173, 96, 96);
-    justify-items: center;
+    border-bottom: 2px solid #092258;
 }
 div.topico h3 {
-    color: rgb(173, 96, 96);
-    margin-bottom: 10px;
-}
-div.topico-centro h3 {
-    color: rgb(173, 96, 96);
+    color: #092258;
     margin-bottom: 10px;
 }
 div.topico p {
     line-height: 1.6;
     text-align: justify;
 }
+div.topico-centro {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #092258;
+    justify-items: center;
+    grid-column: 1 / -1;
+}
+div.topico-centro h3 {
+    color: #092258;
+    margin-bottom: 10px;
+    margin-top: -20px;
+}
 div.topico-centro p {
     line-height: 1.6;
-    text-align: justify;
+    text-align: center;
 }
 
 /*Virtualizaçao*/
