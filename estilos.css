@@ -1,5 +1,7 @@
 @charset "UTF-8";
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
 
 header#cabecalho h1 {
     font-size: 25px;
@@ -84,10 +86,11 @@ h2.titulos {
     border-radius: 20px;
 }
 p.textos {
-    margin: 2%;
+    margin: 3%;
     color: #092258;
     text-align: justify;
     font-size: 20px;
+    font-family: "Manrope", sans-serif;
 }
 /* Linha do tempo */
 section.linha-do-tempo {
@@ -149,12 +152,15 @@ div.evento:nth-child(even)::before {
 div.conteudo h2 {
     color: #092258;
     margin-bottom: 10px;
+    font-family: "Josefin Sans", sans-serif;
 }
 div.conteudo h3 {
     margin-bottom: 8px;
+    font-family: "Josefin Sans", sans-serif;
 }
 div.conteudo p {
     line-height: 1.6;
+    font-family: "Manrope", sans-serif;
 }
 /* Vantagens e desvantagens */
 section.vantagens-desvantagens {
@@ -177,10 +183,13 @@ div.vantagens div.topico:last-child ,
 div.desvantagens div.topico:last-child {
     flex: 1;
 }
-div.coluna h2 {
+div.vantagens h2 , div.desvantagens h2 {
     text-align: center;
-    color: #092258;
+    color: #081e4e;
     margin-bottom: 25px;
+    font-size: 30px;
+    text-shadow: 1px 1px 1px #081e4e;
+    font-family: "Josefin Sans", sans-serif;
 }
 div.topico {
     margin-bottom: 25px;
@@ -190,10 +199,12 @@ div.topico {
 div.topico h3 {
     color: #092258;
     margin-bottom: 10px;
+    font-family: "Josefin Sans", sans-serif;
 }
 div.topico p {
     line-height: 1.6;
     text-align: justify;
+    font-family: "Manrope", sans-serif;
 }
 div.topico-centro {
     margin-bottom: 25px;
@@ -206,10 +217,12 @@ div.topico-centro h3 {
     color: #092258;
     margin-bottom: 10px;
     margin-top: -20px;
+    font-family: "Josefin Sans", sans-serif;
 }
 div.topico-centro p {
     line-height: 1.6;
     text-align: center;
+    font-family: "Manrope", sans-serif;
 }
 
 /*Virtualizaçao*/
@@ -240,6 +253,7 @@ details.tipos{
     color: #092258;
     text-align: justify;
     font-size: 24px;
+    font-family: "Manrope", sans-serif;
 }
 .BeD {
     margin: 2%;
@@ -256,6 +270,9 @@ details.tipos{
     background-color: #7194e06b;
     display: inline-block;
     border-radius: 20px;
+}
+.BeD li {
+    font-family: "Manrope", sans-serif;
 }
 div.beneficios-dificuldades {
     display: grid;
