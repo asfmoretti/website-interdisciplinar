@@ -151,6 +151,56 @@ div.conteudo h3 {
 div.conteudo p {
     line-height: 1.6;
 }
+/* Vantagens e desvantagens */
+section.vantagens-desvantagens {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 85%;
+    margin: 50px auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+div.coluna {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background-color: rgb(245, 207, 201);
+    padding: 30px;
+    border-radius: 15px;
+}
+div.coluna h2 {
+    text-align: center;
+    color: rgb(173, 96, 96);
+    margin-bottom: 25px;
+}
+div.topico {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(173, 96, 96);
+}
+div.topico-centro {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(173, 96, 96);
+    justify-items: center;
+}
+div.topico h3 {
+    color: rgb(173, 96, 96);
+    margin-bottom: 10px;
+}
+div.topico-centro h3 {
+    color: rgb(173, 96, 96);
+    margin-bottom: 10px;
+}
+div.topico p {
+    line-height: 1.6;
+    text-align: justify;
+}
+div.topico-centro p {
+    line-height: 1.6;
+    text-align: justify;
+}
 
 /*Virtualizaçao*/
 
