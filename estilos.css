@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
 
 header#cabecalho h1 {
     font-size: 25px;
@@ -238,6 +239,34 @@ div.modelos {
     border: 3px dashed #092258;
     box-shadow: 0px 0px 5px #092258;
     font-size: 18px;
+}
+
+/*Tipos de servidores*/
+
+p.servicos{
+    margin: 2%;
+    color: #092258;
+    text-align: justify;
+    font-size: 18px;
+}
+details.tipos h3{
+    font-size: 28px;
+    color: #092258;
+    text-indent: 15px;
+    font-family: "Goldman", sans-serif;    
+}
+details.tipos figure{
+    float: right;
+}
+details.tipos img{
+    width: 600px;
+    height: 350px;
+    margin-left: 1%;
+    border: #092258 5px solid;
+    border-radius: 30px;
+}
+figure p.servicos{
+    text-align: center;
 }
 
 /*Virtualizaçao*/
