@@ -23,7 +23,7 @@ footer#rodape {
     padding: 2%;
     color: antiquewhite;
     width: 100%;
-    margin-left: -1%;
+    margin-left: -3%;
     margin-bottom: -1%;
 }
 
@@ -339,4 +339,62 @@ div.beneficios-dificuldades {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     margin: 10px;
+}
+/*Página Inicial*/
+div.menu2{
+	max-width: 80%;
+	gap: 30px;
+	display: flex;
+    justify-content: center;
+    margin: 10px auto;
+    flex-wrap: wrap;
+}
+div.item{
+    background-color: rgb(204, 223, 255);
+    border-radius: 20px;
+    padding: 10px;
+    flex: auto;
+    width: 60px;
+    text-align: center;
+    height: 450px;
+    transition: 0.5s;
+}
+div.item:hover{
+    transform: scale(1.05);
+}
+div.item a{
+    background-color: #8bafff;
+    color: #081e4e;
+    text-decoration: none;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    font-family: "Goldman",sans-serif;
+    transition: all 0.5s;
+}
+div.item a:hover{
+    background-color: #081e4e;
+    color: #8bafff;
+    box-shadow: #000 0px 1px 4px;
+}
+div.item h3{
+    font-family: "Goldman",sans-serif;
+}
+div.item p{
+    font-family: "Manrope", sans-serif;
+}
+div.item img{
+    width: 200px;
+    height: 200px;
+}
+img.inicio{
+    margin-right: 2%;
+    float: right;
+    width: 400px;
+    height: 300px;
+    margin-left: 3%;
+    border: #092258 5px solid;
+    border-radius: 30px;
 }
