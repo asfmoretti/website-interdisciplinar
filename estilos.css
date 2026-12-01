@@ -268,7 +268,22 @@ details.tipos img{
 figure p.servicos{
     text-align: center;
 }
+/* Tabela */
+table.modelos {
+    background-color: #8bb0ffd8;
+    border-collapse: collapse;
+    margin: 2%;
+}
+table.modelos th {
+    border: 2px solid #092258;
+    padding: 1%;
+} 
+table.modelos td {
+    border: 2px solid #092258;
+    padding: 1%;
+    text-align: center;
 
+}
 /*Virtualizaçao*/
 
 h1#titulo_1 {
