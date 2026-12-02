@@ -23,7 +23,7 @@ footer#rodape {
     padding: 2%;
     color: antiquewhite;
     width: 100%;
-    margin-left: -1%;
+    margin-left: -3%;
     margin-bottom: -1%;
 }
 
@@ -268,8 +268,27 @@ details.tipos img{
 figure p.servicos{
     text-align: center;
 }
+/* Tabela */
+table.modelos {
+    background-color: #8bb0ffd8;
+    border-collapse: collapse;
+    margin: 2%;
+}
+table.modelos th {
+    border: 2px solid #092258;
+    padding: 1%;
+} 
+table.modelos td {
+    border: 2px solid #092258;
+    padding: 1%;
+    text-align: center;
 
+<<<<<<< HEAD
 
+=======
+}
+/*Virtualizaçao*/
+>>>>>>> 215842f612847d15c2b867cfe41dcd6ee36a4ce5
 
 h1#titulo_1 {
     text-align: center;
@@ -325,6 +344,7 @@ div.beneficios-dificuldades {
     gap: 20px;
     margin: 10px;
 }
+<<<<<<< HEAD
 .titulo {
     transition: 0.5s;
 }
@@ -386,3 +406,63 @@ div.beneficios-dificuldades {
 }
 
 
+=======
+/*Página Inicial*/
+div.menu2{
+	max-width: 80%;
+	gap: 30px;
+	display: flex;
+    justify-content: center;
+    margin: 10px auto;
+    flex-wrap: wrap;
+}
+div.item{
+    background-color: rgb(204, 223, 255);
+    border-radius: 20px;
+    padding: 10px;
+    flex: auto;
+    width: 60px;
+    text-align: center;
+    height: 450px;
+    transition: 0.5s;
+}
+div.item:hover{
+    transform: scale(1.05);
+}
+div.item a{
+    background-color: #8bafff;
+    color: #081e4e;
+    text-decoration: none;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    font-family: "Goldman",sans-serif;
+    transition: all 0.5s;
+}
+div.item a:hover{
+    background-color: #081e4e;
+    color: #8bafff;
+    box-shadow: #000 0px 1px 4px;
+}
+div.item h3{
+    font-family: "Goldman",sans-serif;
+}
+div.item p{
+    font-family: "Manrope", sans-serif;
+}
+div.item img{
+    width: 200px;
+    height: 200px;
+}
+img.inicio{
+    margin-right: 2%;
+    float: right;
+    width: 400px;
+    height: 300px;
+    margin-left: 3%;
+    border: #092258 5px solid;
+    border-radius: 30px;
+}
+>>>>>>> 215842f612847d15c2b867cfe41dcd6ee36a4ce5
