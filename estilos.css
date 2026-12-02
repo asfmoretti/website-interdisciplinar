@@ -284,12 +284,8 @@ table.modelos td {
     padding: 1%;
     text-align: center;
 
-<<<<<<< HEAD
-
-=======
 }
 /*Virtualizaçao*/
->>>>>>> 215842f612847d15c2b867cfe41dcd6ee36a4ce5
 
 h1#titulo_1 {
     text-align: center;
@@ -345,7 +341,6 @@ div.beneficios-dificuldades {
     gap: 20px;
     margin: 10px;
 }
-<<<<<<< HEAD
 .titulo {
     transition: 0.5s;
 }
@@ -411,8 +406,6 @@ div.beneficios-dificuldades {
     border-radius: 20px;
 }
 
-
-=======
 /*Página Inicial*/
 div.menu2{
 	max-width: 80%;
