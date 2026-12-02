@@ -24,6 +24,7 @@ footer#rodape {
     color: antiquewhite;
     width: 100%;
     margin-left: -3%;
+    margin-left: -1%;
     margin-bottom: -1%;
 }
 
@@ -348,6 +349,8 @@ div.beneficios-dificuldades {
 .titulo {
     transition: 0.5s;
 }
+
+
 .titulo:hover {
     transform: scale(1.05);
    
@@ -356,6 +359,9 @@ div.beneficios-dificuldades {
 }
 
 
+.titulo {
+    transition: 0.5s;
+}
 
 
 .sobre-etapas {
@@ -465,4 +471,5 @@ img.inicio{
     border: #092258 5px solid;
     border-radius: 30px;
 }
->>>>>>> 215842f612847d15c2b867cfe41dcd6ee36a4ce5
+
+
