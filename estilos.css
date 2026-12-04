@@ -283,7 +283,6 @@ table.modelos td {
     border: 2px solid #092258;
     padding: 1%;
     text-align: center;
-
 }
 /*Virtualizaçao*/
 
@@ -405,7 +404,6 @@ div.beneficios-dificuldades {
     display: inline-block;
     border-radius: 20px;
 }
-
 /*Página Inicial*/
 div.menu2{
 	max-width: 80%;
@@ -464,5 +462,68 @@ img.inicio{
     border: #092258 5px solid;
     border-radius: 30px;
 }
+.equipe {
+    text-align: center;
+    margin: 40px auto;
+    width: 90%;
+}
+
+.integrantes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.participante {
+    width: 20%;
+    padding: 15px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.participante img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.participante h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.participante p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.participante:hover {
+    transform: scale(1.04);
+    box-shadow: 0 4px 12px #00000030;
+}
 
 
+.foto-equipe {
+    width: 65%;
+    margin: 50px auto 20px;
+}
+
+.foto-equipe img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.foto-equipe p {
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 10px;
+}
+.equipe h2 {
+    font-size: 30px;
+    font-family: cinzel, serif;
+    color: #092258; 
+}
